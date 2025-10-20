@@ -1,0 +1,7 @@
+tkinter
+pillow==10.0.0
+pandas==2.0.3
+selenium==4.13.0
+requests==2.31.0
+pyinstaller==6.1.0
+firebase-admin==6.2.0
